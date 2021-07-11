@@ -3,5 +3,6 @@ Contents
 * [formulas for deriving data](https://github.com/rkawhite/NewZealandUniversityResearchOutputs/wiki/Formulas-for-deriving-data)
 * [Journals with no APC info](https://github.com/rkawhite/NewZealandUniversityResearchOutputs/wiki/Journals-with-no-APC-information)
 * [Repository not recognised by Unpywall](https://github.com/rkawhite/NewZealandUniversityResearchOutputs/wiki/Repository-not-recognised-by-Unpaywall)
+* [Notes on gathering 2019 data using the Program](https://github.com/rkawhite/NewZealandUniversityResearchOutputs/wiki/Gathering-2019-Research-Output-Data-for-the-Programme)
 
 

@@ -1,4 +1,3 @@
-# Analysis of funder information
 ## General Notes
 * Funder data comes from Scopus (also the file has a Crossref column but Scopus is more comprehensive). Could use both but haven't so far.
 * It is stored in (2019 output file), in 2018 it was col AV

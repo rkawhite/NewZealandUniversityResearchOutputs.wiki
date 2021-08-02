@@ -21,6 +21,9 @@ US govt|the last part of the formula is to exclude a number of non-US funders th
 UK Govt|fairly standard in the names of their major funders in the UK|=OR(ISNUMBER(SEARCH("Biotechnology and Biological Sciences Research Council",AV2)),ISNUMBER(SEARCH("Economic and Social Research Council",AV2)),ISNUMBER(SEARCH("Engineering and Physical Sciences Research Council",AV2)),ISNUMBER(SEARCH("National Institute for Health Research",AV2)))
 AU Govt|Two major AU funders|=OR(ISNUMBER(SEARCH("Australian Research Council",AV2)),ISNUMBER(SEARCH("National Health and Medical Research Council",AV2)))
 
+## How to analyse research listed as funded by your university
+This is to be viewed with some caution, since authors may well list their university as a funder during an article submission process even if they're not really specifically funded. However the above formulae can be used as a basis for finding the right string in the funder column.
+
 ## Filters for analysis in pivot tables
 ### NZ v other countries
 * Year

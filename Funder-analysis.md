@@ -21,8 +21,30 @@ US govt|the last part of the formula is to exclude a number of non-US funders th
 UK Govt|fairly standard in the names of their major funders in the UK|=OR(ISNUMBER(SEARCH("Biotechnology and Biological Sciences Research Council",AV2)),ISNUMBER(SEARCH("Economic and Social Research Council",AV2)),ISNUMBER(SEARCH("Engineering and Physical Sciences Research Council",AV2)),ISNUMBER(SEARCH("National Institute for Health Research",AV2)))
 AU Govt|Two major AU funders|=OR(ISNUMBER(SEARCH("Australian Research Council",AV2)),ISNUMBER(SEARCH("National Health and Medical Research Council",AV2)))
 
+## Filters for analysis in pivot tables
+### NZ v other countries
+* Year
+* NZ reprint author
+* author count>20
+* NZ Govt
+* US govt
+* UK govt
+* AU govt
+* and "Is OA" for count and percentage
+
+### NZ funders
+* Year
+* NZ reprint author
+* author count>20
+* Rutherford
+* Marsden
+* Royal society of NZ
+* MBIE
+* HRC
+* and then "OA status" to break down each funder in to the different access types; do both count and percentage
 
 ## Links to funder info in our published paper for example of our analysis of 2017 outputs by NZ researchers
 [Proportion of open articles funded by major New Zealand funders](https://doi.org/10.7717/peerj.11417/table-10)
 
 [Comparison of funded articles by country](https://doi.org/10.7717/peerj.11417/table-11)
+

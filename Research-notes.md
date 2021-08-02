@@ -1,5 +1,6 @@
-Outputs from our project: reports and infographics on the  [CONZUL website](https://www.universitiesnz.ac.nz/about-universities-new-zealand/unz-committees-and-working-groups/council-new-zealand-university)
-[Code for the program to gather the data](https://github.com/bruce-white-mass/conzul-oa-project) 
+Outputs from our project: reports and infographics on the [CONZUL website](https://www.universitiesnz.ac.nz/about-universities-new-zealand/unz-committees-and-working-groups/council-new-zealand-university)
+
+And here is the [Code for the program to gather the data](https://github.com/bruce-white-mass/conzul-oa-project) 
 
 # Our definitions of OA types
 

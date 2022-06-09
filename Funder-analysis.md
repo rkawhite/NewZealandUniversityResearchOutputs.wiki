@@ -2,6 +2,8 @@
 * Funder data comes from Scopus (also the file has a Crossref column but Scopus is more comprehensive). Could use both but haven't so far.
 * It is stored in (2019 output file), in 2018 it was col AV
 * This data is quite messy. A single funder may be named in a variety of ways.
+* For the 2020 data a new columns were created with the heading for each NZ funder eg: MBIE.
+* **Please note that these formulas may need to be updated to match the funder column in the csv file**
 
 ## How to search for funder strings - formulae
 Funder|Notes|formula
